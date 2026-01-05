@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Code intel</title>
+  <%= csrf_meta_tags %>
+  <%= csp_meta_tag %>
+
+  <%= yield :head %>
+
+  <%= javascript_importmap_tags %>
+  <%= stylesheet_link_tag    "code_intel/application", media: "all" %>
+</head>
+<body>
+
+<%= yield %>
+
+</body>
+</html>

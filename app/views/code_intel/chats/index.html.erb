@@ -1,0 +1,8 @@
+<div class="flex">
+<h1>Chats</h1>
+<%= link_to "Create New chat", new_chat_path, class: "m-4 p-4 bg-indigo-300" %>
+</div>
+<% @chats.each do |chat| %>
+   <%= link_to chat.title, chat, class: "text-blue-300" %>
+<%end%>
+

@@ -1,0 +1,7 @@
+<%= form_with(model: chat, url: chats_path) do |form| %>
+  <%= form.text_area :prompt,
+        placeholder: "Ask something about your code...",
+        class: "w-full rounded-xl" %>
+
+  <%= form.submit "Start a new chat" %>
+<%end%>

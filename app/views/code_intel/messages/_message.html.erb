@@ -1,0 +1,11 @@
+<div id="<%= dom_id(message) %>" class="message">
+  <% if message.role == "user" %>
+    <div class="user-message">
+      <%= message.content %>
+    </div>
+  <% else %>
+    <div class="font-semi-bold">
+      <%= message.content.presence || "Thinking…" %>
+    </div>
+  <% end %>
+</div>

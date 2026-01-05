@@ -1,0 +1,11 @@
+<% content_for :title, "Chat" %>
+
+<%= turbo_stream_from @chat %>
+
+<h1>Chat <%= @chat.title %></h1>
+
+<div id="messages">
+  <%= render @chat.messages %>
+</div>
+
+<%= render "code_intel/messages/form", chat: @chat %>
