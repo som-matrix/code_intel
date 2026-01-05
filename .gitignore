@@ -3,7 +3,6 @@
 /log/*.log
 /pkg/
 /tmp/
-/test
 /test/dummy/log/*.log
 /test/dummy/storage/
 /test/dummy/tmp/
